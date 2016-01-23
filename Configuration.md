@@ -11,12 +11,12 @@
 ### ```Tabs```
 * The tabs for the items or blocks being sold.
 * Format: ```TabID,Name,Icon:DataValue```
-* Default: To large to post here.  Just backup your config.
+* Example: ```0,Building Blocks,STONE:1```
 
 ### ```Items```
 * List of items sold in the shop.
 * Format: ```TabID,Item/Block:Data,BuyCost```
-* Default: To large to post here.  Just backup your config.
+* Example: ```0,STONE:1,5```
 
 ### Final Note
 * Make sure to always include the ```:data``` at the end of the icon or item/block.
